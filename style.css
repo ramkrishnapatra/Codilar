@@ -90,6 +90,7 @@
 .WrapDiv2 {
     width: 50%;
     display: block;
+    position: relative;
 }
 .WrapDiv .wrapImage {
     width: 100%;
@@ -112,6 +113,7 @@ position: sticky;
 .container{
 position: relative;
 width: 100%;
+height: auto;
 }
 
 .smallImage{
@@ -122,6 +124,9 @@ width: 100%;
 .bigImage{
     display: none;
 }
+.smTag{
+    display: block;
+}
 .smallImage{
      width: 100%;
     height: auto;
@@ -131,6 +136,7 @@ width: 100%;
 .WrapDiv .WrapDiv2{
     width: 100%;
     display: block;
+    
 }
 .navTextList{
     display: none;
@@ -139,5 +145,15 @@ body{
     width: 100vw;
     position: relative;
 }
+}
+
+.overlayText{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+   
+}
+.smTag{
+    display: none;
 }
 
