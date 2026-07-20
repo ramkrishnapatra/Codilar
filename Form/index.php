@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Welcome to Travel From</title>
+    <title>Welcome to Register From</title>
     <style>
         * {
             margin: 0;
